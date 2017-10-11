@@ -35,6 +35,6 @@ _Apos remover, faz-se necessário sobrescrever este vetor atualizado no arquivo_
 
 
 ## Referencias:
-[Json-Python](https://docs.python.org/3/library/json.html#module-json)
-[EstruturaDeDados](https://docs.python.org/2/tutorial/datastructures.html)
-[MicropythonJson](http://docs.micropython.org/en/latest/pyboard/library/ujson.html)
+[Json-Python](https://docs.python.org/3/library/json.html#module-json) <br>
+[EstruturaDeDados](https://docs.python.org/2/tutorial/datastructures.html) <br>
+[MicropythonJson](http://docs.micropython.org/en/latest/pyboard/library/ujson.html) <br>
